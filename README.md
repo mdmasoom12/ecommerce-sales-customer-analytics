@@ -1,82 +1,109 @@
-# E-Commerce Sales & Customer Analytics
+# 🛍️ E-Commerce Sales & Customer Analytics Dashboard
 
-An end-to-end analytics project using Python, Pandas, SQL/MySQL and an interactive Streamlit dashboard. The repository includes raw and cleaned CSV datasets, data preparation and analysis scripts, SQL queries, and a runnable dashboard.
+An interactive E-Commerce Sales and Customer Analytics Dashboard built using **Python, Pandas, Streamlit, and Plotly** to analyze sales performance, customer behavior, product trends, and payment insights.
 
-## Features
-- Customer, product, order, sales, revenue and payment analysis
-- CSV-based data preparation and exploratory analysis
-- MySQL schema, validation, business-analysis and time-series queries
-- Interactive dashboard with date, state, category and order-status filters
-- Revenue, order, customer, units, AOV and profit KPIs
-- Product/category performance, customer analysis and payment views
-- Filtered CSV export and dataset-quality checks
+## 🚀 Project Overview
 
-## Quick start (Windows / PowerShell)
+This project transforms e-commerce data into meaningful business insights through an interactive dashboard. It helps understand revenue performance, order trends, customer activity, product categories, and payment patterns.
 
-1. Open this `E-Commerce-Analytics` folder in VS Code.
-2. Create and activate a virtual environment:
+## ✨ Key Features
 
-   ```powershell
-   py -m venv .venv
-   .\.venv\Scripts\Activate.ps1
-   ```
+- 📊 Interactive sales analytics dashboard
+- 💰 Total revenue and average order value analysis
+- 📦 Order and units sold tracking
+- 👥 Customer analytics and segmentation
+- 🛒 Product and category performance analysis
+- 💳 Payment method analysis
+- 📈 Monthly revenue trends
+- 🔍 Interactive dashboard filters
+- 📥 Filtered data export to CSV
+- 🧹 Data quality exploration
 
-3. Install dependencies and launch:
+## 🛠️ Technologies Used
 
-   ```powershell
-   python -m pip install --upgrade pip
-   pip install -r requirements.txt
-   python -m streamlit run dashboard/app.py
-   ```
+- Python
+- Pandas
+- Streamlit
+- Plotly
+- SQL
+- Git & GitHub
 
-4. Streamlit will print a local URL (normally `http://localhost:8501`). Open it in your browser.
-
-The dashboard uses the included cleaned CSV files and can run without MySQL. If the cleaned files are missing, run the cleaning workflow first.
-
-## Project layout
+## 📁 Project Structure
 
 ```text
 E-Commerce-Analytics/
-├── data/
-│   ├── raw/                 # Original source CSV files
-│   └── cleaned/             # Prepared CSV files used by dashboard
+│
 ├── dashboard/
-│   ├── app.py               # Interactive Streamlit dashboard
+│   ├── app.py
 │   └── README.md
+│
+├── data/
+│
 ├── python/
-│   ├── 01.load/             # Data loading, generation and quality checks
-│   ├── 02.clean_data/       # Cleaning workflow
-│   ├── 03.EDA/              # Exploratory analysis
-│   ├── 04_analysis/         # Business analysis
-│   └── 05_visualization/    # Static charts
+│
 ├── sql/
-│   ├── 00_database/
-│   ├── 01_validation/
 │   ├── 03_analysis/
 │   ├── 04_metrics/
 │   └── 05_time_series/
-├── powerbi/                 # Reserved for a Power BI .pbix deliverable
-├── reports/                 # Reserved for generated reports
+│
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-## Metric definitions
-- **Sales revenue:** sum of `quantity × selling_price` from order items in the selected order filters.
-- **Estimated profit:** sales revenue less `quantity × product cost`; this is a dataset-based estimate, not audited accounting profit.
-- **Average order value:** filtered sales revenue divided by distinct orders represented in the filtered order items.
-- **Payment success rate:** successful payment records divided by all payment records. Payment status is separate from order status.
+## ⚙️ Installation & Setup
 
-## MySQL workflow
-1. Install MySQL 8.0+ and start the server.
-2. Run `sql/00_database/001_create_database_and_tables.sql`.
-3. Import CSV files in the order documented in the SQL README / project notes.
-4. Run the validation scripts in `sql/01_validation/`.
-5. Run analysis, metrics and time-series queries in their respective folders.
+### 1. Clone the Repository
 
-Database credentials are intentionally not stored in this repository. Do not commit passwords or `.env` secrets.
+```bash
+git clone https://github.com/mdmasoom12/ecommerce-sales-customer-analytics.git
+```
 
-## Important notes / current scope
-- The dashboard is provided as a runnable alternative for an absent Power BI file. A `.pbix` file is not included; create/import the model in Power BI Desktop if a native Power BI deliverable is required.
-- The `notebooks/` and `reports/` folders are reserved; no notebooks or generated report files were present in the supplied archive.
-- Existing legacy analysis scripts may contain machine-specific absolute Windows paths. The new dashboard uses paths relative to its own file and is portable.
+### 2. Navigate to Project Directory
+
+```bash
+cd ecommerce-sales-customer-analytics
+```
+
+### 3. Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 4. Run the Dashboard
+
+```bash
+python -m streamlit run dashboard/app.py
+```
+
+### 5. Open in Browser
+
+```text
+http://localhost:8501
+```
+
+## 📊 Dashboard Analytics
+
+The dashboard includes:
+
+- **Overview:** Revenue, orders, customers, units sold and monthly trends.
+- **Sales & Products:** Product and category performance.
+- **Customers:** Customer behavior and segmentation.
+- **Payments:** Payment method insights.
+- **Data Explorer:** Explore and export filtered datasets.
+
+## 🎯 Project Objective
+
+The main objective is to convert raw e-commerce data into actionable insights that support better business decisions, improve customer understanding, and monitor sales performance.
+
+## 👨‍💻 Author
+
+**Md Masoom**
+
+- GitHub: https://github.com/mdmasoom12
+- LinkedIn: https://www.linkedin.com/in/mohammad-masoom-076412294/
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
