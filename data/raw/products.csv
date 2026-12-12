@@ -1,0 +1,501 @@
+product_id,product_name,category_id,brand,price,cost
+1,Shampoo Max,13,ProLine,51628.33,35641.33
+2,Mixer Elite,5,HomeMax,19441.22,13363.79
+3,Notebook X,1,HomeMax,85836.39,51988.6
+4,Yoga Mat Pro,7,ProLine,5259.39,3366.28
+5,Bluetooth Speaker Elite,15,Nova,8550.67,5047.22
+6,Shoes Max,2,NextGen,35761.6,20081.2
+7,Chair Elite,11,Vision,95118.11,53807.4
+8,Backpack Max,7,NextGen,75210.47,43281.06
+9,Smart Watch Plus,6,Nova,25625.62,15396.74
+10,Smartphone Elite,1,Elite,52472.73,29812.51
+11,Chair Plus,13,TechPro,29258.78,13755.18
+12,Jeans Max,7,UrbanStyle,25684.33,12515.43
+13,Tablet Max,15,ProLine,26149.21,18812.89
+14,Sofa Max,10,HomeMax,692.84,506.18
+15,Chair Elite,4,Nova,91232.5,72925.7
+16,Football Plus,9,Nova,83682.44,61691.01
+17,Headphones Elite,12,HomeMax,2184.01,1170.2
+18,Toy Car X,1,UrbanStyle,29970.24,23311.26
+19,Mouse X,15,Nova,64370.18,30335.55
+20,Perfume Max,13,Vision,73185.94,46780.09
+21,Laptop X,4,TechPro,77730.54,42541.3
+22,Tablet,4,Elite,57922.96,37902.39
+23,Headphones X,11,ProLine,47667.91,29538.7
+24,Sofa Plus,15,UrbanStyle,84101.82,47754.9
+25,Tablet Pro,9,SmartLife,,12388.62
+26,Laptop Max,9,HomeMax,31913.76,14832.98
+27,Football Elite,6,Vision,75228.85,46811.16
+28,Mixer Max,1,HomeMax,49926.88,33636.01
+29,Tablet,10,Vision,2080.08,1181.22
+30,Bluetooth Speaker,1,ProLine,98262.59,44255.64
+31,Tablet Plus,5,Nova,65137.23,47749.48
+32,Monitor Pro,13,UrbanStyle,35506.67,22570.03
+33,Chair Max,6,NextGen,61130.31,46144.31
+34,Notebook Max,4,ProLine,15525.77,8222.06
+35,Jacket,12,Elite,46091.67,25350.23
+36,T-Shirt X,8,SmartLife,36656.9,28666.31
+37,Chair Elite,2,Vision,73833.85,58897.29
+38,Keyboard Plus,12,UrbanStyle,568.62,359.76
+39,Cookware Set Max,14,Elite,78713.44,49746.89
+40,Chair Max,12,HomeMax,10780.92,6437.28
+41,Football Plus,11,Nova,16997.86,12952.8
+42,Face Wash Max,12,ProLine,72312.64,42075.86
+43,Tablet Plus,13,SmartLife,46032.81,34226.56
+44,Chair Plus,15,HomeMax,10045.97,7974.16
+45,Laptop Elite,12,HomeMax,40404.94,30109.7
+46,Face Wash,11,Vision,8827.89,4257.65
+47,Toy Car Pro,15,SmartLife,46980.16,29373.33
+48,Bluetooth Speaker Elite,13,ProLine,82368.2,60754.44
+49,Shoes X,5,Elite,54966.18,40817.42
+50,Bluetooth Speaker Plus,15,HomeMax,13525.05,9517.94
+51,Sofa Pro,11,ProLine,45140.94,28253.96
+52,Bluetooth Speaker Plus,1,ProLine,22954.3,15787.01
+53,Smartphone,1,Elite,81292.63,58288.33
+54,Novel Max,6,NextGen,87317.53,61127.82
+55,Shampoo X,1,NextGen,28200.68,17289.99
+56,Backpack,10,NextGen,26097.11,17471.81
+57,Sofa Max,7,TechPro,-100.0,20732.9
+58,Toy Car X,14,NextGen,54170.53,37373.43
+59,Mouse Elite,12,TechPro,51516.0,29542.36
+60,Sofa X,6,Prime,5996.2,3917.68
+61,Cookware Set,9,Vision,62793.31,31941.51
+62,Chair Max,4,HomeMax,55139.3,33367.7
+63,Laptop Plus,9,Elite,95956.59,66194.38
+64,Bluetooth Speaker Plus,2,UrbanStyle,59449.05,40927.14
+65,Building Blocks,2,Prime,78677.86,51999.73
+66,Headphones X,12,UrbanStyle,87873.7,56361.14
+67,Mixer,15,Elite,78953.34,49981.27
+68,Face Wash Pro,14,Nova,51172.21,25424.16
+69,Novel Elite,11,ProLine,902.88,533.26
+70,Notebook Pro,1,HomeMax,4898.12,3208.99
+71,Football Plus,8,Vision,59030.07,29538.2
+72,Toy Car Plus,10,Vision,22545.59,17289.11
+73,Building Blocks Elite,11,NextGen,66203.02,43867.13
+74,Smartphone Plus,15,NextGen,71442.04,33255.09
+75,Jacket X,6,HomeMax,61495.51,46231.6
+76,Backpack Max,4,NextGen,69113.6,31422.11
+77,Monitor,8,HomeMax,10335.82,5269.03
+78,Backpack Max,2,Prime,34158.31,15881.83
+79,Shampoo Pro,8,Vision,35876.14,24227.07
+80,Cookware Set X,8,Vision,67615.09,47919.0
+81,Perfume Max,5,Vision,26488.07,14804.52
+82,Mouse Pro,9,SmartLife,97191.49,54327.82
+83,Sofa Pro,15,UrbanStyle,65209.79,45356.42
+84,Monitor,15,HomeMax,79369.22,59351.6
+85,Table Elite,7,Elite,11560.32,7742.23
+86,Building Blocks X,14,ProLine,60253.7,42796.94
+87,Jacket Elite,11,UrbanStyle,61867.44,39484.07
+88,Face Wash Max,4,Prime,80468.8,53885.7
+89,Chair Max,7,ProLine,26487.78,20970.76
+90,Camera Pro,13,Elite,91514.95,72881.27
+91,Notebook Elite,12,TechPro,95387.13,70113.47
+92,Mouse Plus,7,NextGen,61392.97,37935.82
+93,Shampoo Plus,9,NextGen,86886.68,49896.72
+94,Jacket,6,UrbanStyle,91716.25,60578.31
+95,Jacket Plus,11,Vision,10625.17,6244.69
+96,Cricket Bat Plus,13,TechPro,71124.9,35409.3
+97,Table Max,6,UrbanStyle,92192.31,62843.91
+98,Monitor Plus,14,Prime,,8511.02
+99,Table Max,2,HomeMax,62757.51,33826.38
+100,Shoes Elite,10,HomeMax,2591.81,1589.55
+101,Camera Elite,5,Elite,,59124.51
+102,Cricket Bat Pro,3,Prime,34668.62,23271.88
+103,Camera,9,SmartLife,8416.64,5634.85
+104,Building Blocks X,12,Nova,11667.48,5510.26
+105,Laptop Plus,6,TechPro,89776.47,42816.45
+106,Mixer X,7,SmartLife,7366.17,5465.29
+107,Smart Watch Plus,15,SmartLife,78816.02,43738.81
+108,Sofa Elite,11,ProLine,-100.0,32918.7
+109,Novel X,5,NextGen,20498.89,12717.48
+110,Laptop,5,UrbanStyle,99623.14,65454.59
+111,Jeans Max,9,HomeMax,66510.9,53137.04
+112,Building Blocks Pro,13,Prime,81228.39,48628.46
+113,Cricket Bat Pro,15,Elite,57598.77,38938.69
+114,Novel Plus,12,Elite,11834.19,9014.6
+115,Jacket Elite,7,Elite,12486.81,8880.48
+116,Shoes Pro,7,Elite,349.27,279.1
+117,Monitor Max,15,Nova,17554.83,13737.45
+118,Yoga Mat Plus,3,HomeMax,13537.22,9403.39
+119,Cookware Set X,5,HomeMax,54512.94,25911.62
+120,Jacket Elite,12,NextGen,55461.93,42255.68
+121,Cookware Set,6,NextGen,1811.31,1115.81
+122,Headphones Max,10,Elite,15142.05,8427.31
+123,Tablet Max,2,HomeMax,2884.8,1463.95
+124,Notebook Max,13,Elite,6454.18,3591.21
+125,T-Shirt Elite,15,Elite,88191.87,44011.22
+126,Smartphone Pro,14,UrbanStyle,55048.63,29517.98
+127,Mouse Pro,7,Prime,56847.64,41146.5
+128,Toy Car,12,Prime,38262.94,25418.81
+129,Mixer Plus,6,NextGen,64008.01,39690.64
+130,Notebook Max,7,Nova,81226.9,45042.0
+131,Mouse X,1,Prime,32472.96,25669.26
+132,Headphones,6,SmartLife,72256.24,37782.8
+133,Camera,13,NextGen,25730.64,16525.87
+134,Keyboard X,3,Nova,91078.38,48275.44
+135,Sofa Plus,5,Prime,95678.87,45269.18
+136,Jeans,5,NextGen,73945.92,35441.7
+137,Mixer Plus,5,SmartLife,15051.93,7262.23
+138,Yoga Mat X,12,ProLine,45907.25,28966.12
+139,Backpack Plus,14,Nova,6540.06,4945.57
+140,Laptop X,5,NextGen,32358.62,17323.22
+141,Shoes Elite,11,Vision,9656.91,5002.39
+142,T-Shirt X,13,Vision,5349.51,2594.33
+143,Monitor Pro,8,Prime,31339.58,20489.94
+144,Headphones Max,2,Elite,23038.23,14248.76
+145,Face Wash Pro,3,Vision,94539.8,43032.04
+146,Table Elite,2,Elite,9912.32,6594.65
+147,Chair Max,11,NextGen,42439.82,21012.2
+148,Smartphone Elite,14,Nova,64303.02,43603.51
+149,Notebook Elite,3,HomeMax,82232.42,55900.86
+150,Yoga Mat,15,UrbanStyle,7395.78,5766.66
+151,Cricket Bat Plus,12,UrbanStyle,1421.29,656.12
+152,Smartphone Plus,4,Prime,95901.98,57647.45
+153,Perfume Max,11,Prime,91013.37,41557.02
+154,Novel Plus,15,TechPro,16986.33,12048.66
+155,Yoga Mat Plus,5,Nova,2925.39,1735.05
+156,Backpack Pro,2,ProLine,25758.24,18249.39
+157,Laptop Pro,3,HomeMax,98313.77,58066.9
+158,Notebook,4,UrbanStyle,52026.82,25756.07
+159,Smartphone Pro,5,ProLine,99123.14,52657.93
+160,Keyboard,3,UrbanStyle,17774.86,10315.7
+161,Laptop Pro,11,Nova,96095.85,68103.71
+162,Headphones Pro,14,SmartLife,75864.83,40937.35
+163,Monitor X,4,UrbanStyle,10282.67,5447.13
+164,Keyboard X,6,HomeMax,38007.48,30044.92
+165,Monitor,3,Elite,59850.95,33961.66
+166,Camera Max,11,Vision,12798.79,7122.5
+167,Camera Max,7,Nova,61019.31,36603.59
+168,Tablet X,3,SmartLife,51297.48,30793.34
+169,Cricket Bat Pro,3,Prime,73022.31,47769.01
+170,Shoes Elite,4,HomeMax,63738.41,39246.52
+171,Shampoo X,5,UrbanStyle,55104.62,36852.88
+172,Sofa Plus,10,TechPro,35749.9,26533.35
+173,Perfume Plus,6,Elite,99728.43,79148.75
+174,Novel Max,6,NextGen,56359.51,26670.31
+175,Toy Car Elite,13,HomeMax,96052.03,55653.14
+176,Face Wash X,14,Elite,6245.75,4813.24
+177,Smart Watch Max,5,HomeMax,47378.71,37780.57
+178,Jeans X,4,NextGen,69857.33,35329.57
+179,Tablet Elite,13,HomeMax,43543.36,24437.55
+180,Mouse X,6,Elite,58139.91,40191.53
+181,Football,3,Prime,88093.47,57419.8
+182,Monitor Plus,12,Elite,29105.68,22035.92
+183,Building Blocks X,8,NextGen,15243.31,7410.39
+184,Keyboard,2,Elite,45875.12,30997.89
+185,Cricket Bat,4,SmartLife,54795.82,28965.72
+186,Shampoo Max,4,Elite,41200.26,23277.46
+187,Shampoo X,4,Elite,2808.19,2035.03
+188,Table Plus,12,HomeMax,29744.3,18281.92
+189,Cookware Set X,10,TechPro,78775.31,37576.4
+190,Notebook Plus,6,TechPro,67446.32,42156.15
+191,Toy Car X,7,TechPro,65646.71,45501.27
+192,Monitor Pro,1,UrbanStyle,49810.86,26044.94
+193,Smartphone Elite,7,Nova,69175.11,49892.92
+194,Tablet X,2,Vision,61431.75,45157.34
+195,Perfume Pro,15,SmartLife,55682.01,27784.11
+196,Mouse Pro,10,SmartLife,13355.13,6582.34
+197,Yoga Mat Plus,7,NextGen,59296.9,32865.16
+198,Keyboard Max,7,ProLine,64315.94,47813.44
+199,Face Wash Plus,14,Prime,38982.32,27127.25
+200,Jeans Plus,13,TechPro,91732.68,47420.22
+201,Bluetooth Speaker,8,ProLine,93088.62,69928.27
+202,Toy Car Max,11,ProLine,1332.55,784.06
+203,Chair,5,UrbanStyle,8176.4,5590.36
+204,Shoes,11,ProLine,91122.11,63923.24
+205,Headphones X,8,Nova,41117.8,32744.2
+206,Shampoo X,7,ProLine,22574.8,12755.28
+207,Smartphone Pro,2,Prime,95602.07,46615.82
+208,Football X,13,HomeMax,2948.48,1741.0
+209,Cookware Set Max,10,TechPro,73191.88,33804.44
+210,Monitor Plus,4,NextGen,27363.1,14917.37
+211,Shampoo Elite,15,HomeMax,83356.43,56672.12
+212,Tablet X,11,ProLine,79497.68,43604.99
+213,Yoga Mat,9,TechPro,26677.16,18805.52
+214,Shoes Elite,14,SmartLife,60129.44,27851.6
+215,Table Pro,15,SmartLife,10552.2,4786.98
+216,Face Wash,10,Nova,59113.42,40208.54
+217,Notebook Max,1,Nova,,50770.52
+218,Chair X,3,Elite,83113.21,49537.98
+219,Smart Watch Elite,15,TechPro,91614.67,73267.74
+220,Cookware Set X,15,TechPro,4147.64,2290.29
+221,Football Plus,14,Prime,25930.13,19794.06
+222,Table Max,5,HomeMax,,70958.79
+223,Mouse Pro,6,ProLine,42661.62,29580.53
+224,Smart Watch Elite,11,TechPro,83765.88,64905.99
+225,Building Blocks X,4,NextGen,38339.33,18324.02
+226,Notebook,2,TechPro,88399.22,64244.18
+227,Toy Car Plus,4,SmartLife,78312.55,37920.22
+228,Notebook Pro,15,NextGen,99636.61,55418.81
+229,Notebook Pro,11,Vision,16324.88,12676.24
+230,Face Wash Pro,13,Vision,29074.95,14297.05
+231,Notebook,8,NextGen,30047.58,14959.22
+232,Perfume Pro,15,Elite,77306.18,51226.96
+233,Notebook X,8,Elite,36976.54,21564.63
+234,Cookware Set Pro,4,TechPro,24036.44,17450.85
+235,Building Blocks,1,TechPro,50031.84,33277.84
+236,Jeans Pro,11,UrbanStyle,78289.25,62597.31
+237,Face Wash Plus,4,Nova,12073.25,6632.87
+238,Perfume Plus,2,Prime,8423.64,4779.83
+239,Shoes X,1,UrbanStyle,66413.25,52335.91
+240,Headphones Elite,7,Prime,54877.18,40332.1
+241,Backpack Plus,3,SmartLife,75814.46,47300.4
+242,Headphones Pro,15,NextGen,14065.28,8117.77
+243,Yoga Mat Pro,12,Vision,93436.88,57303.96
+244,Perfume X,10,Prime,27736.54,17584.94
+245,Jeans X,7,ProLine,28376.19,18432.45
+246,Smartphone Pro,4,Prime,37050.57,24334.68
+247,Jacket Max,7,HomeMax,93920.19,72408.25
+248,T-Shirt X,6,UrbanStyle,29765.12,14911.6
+249,Face Wash,8,Elite,8824.92,4453.25
+250,Football,3,SmartLife,36290.2,20991.54
+251,Notebook Pro,7,TechPro,47745.81,32570.66
+252,Notebook,5,HomeMax,92113.94,45037.37
+253,Novel Elite,1,Elite,51022.55,40027.31
+254,Keyboard Max,14,NextGen,4244.42,2950.52
+255,Yoga Mat Pro,13,Elite,87719.49,39579.09
+256,Table X,7,TechPro,6087.65,3318.87
+257,Bluetooth Speaker X,8,UrbanStyle,14243.72,8761.3
+258,Chair,4,UrbanStyle,11309.8,6479.51
+259,Monitor Plus,3,Vision,55310.98,28393.53
+260,Camera Pro,3,UrbanStyle,53697.79,33016.88
+261,Mouse Max,9,SmartLife,99992.39,65681.94
+262,Laptop Max,1,Vision,9408.49,6625.47
+263,Jacket X,5,TechPro,80292.87,42544.03
+264,Smart Watch Plus,12,Prime,34833.52,16037.19
+265,Backpack Elite,4,Vision,92779.03,47099.85
+266,Bluetooth Speaker Pro,10,TechPro,79196.26,47742.53
+267,Perfume,11,Nova,36066.54,22407.47
+268,Football Elite,10,Vision,52514.25,24168.3
+269,Notebook Pro,1,ProLine,2568.22,1425.45
+270,Building Blocks,5,TechPro,94333.58,50459.47
+271,Backpack Plus,10,TechPro,78707.0,49482.19
+272,Face Wash Max,15,NextGen,28933.54,18647.22
+273,Cricket Bat,5,TechPro,13063.5,6045.06
+274,Chair,11,Nova,55635.46,36918.86
+275,Monitor Max,7,Nova,49872.64,38374.72
+276,Monitor Elite,11,UrbanStyle,55919.45,40294.89
+277,Monitor,2,NextGen,62132.4,47637.86
+278,Building Blocks Plus,5,ProLine,82237.53,48592.03
+279,Backpack Max,1,NextGen,55344.45,43458.54
+280,T-Shirt X,13,Nova,57302.07,39782.27
+281,Football Max,9,Nova,18819.93,14362.95
+282,Shoes X,14,Nova,-100.0,62544.75
+283,Camera Max,12,Vision,89407.54,56499.99
+284,Laptop Elite,7,Prime,6854.42,3200.77
+285,Jacket Plus,7,Prime,23506.12,16798.67
+286,Toy Car Pro,8,NextGen,8482.84,4762.45
+287,Headphones Plus,7,SmartLife,41941.82,27096.45
+288,Toy Car X,10,Nova,6046.9,3478.18
+289,Tablet Plus,9,ProLine,47995.28,28291.48
+290,Face Wash X,3,SmartLife,84918.18,47003.6
+291,Football Elite,8,Nova,85996.19,44126.58
+292,Camera,9,SmartLife,18581.73,13200.11
+293,Mouse Max,3,SmartLife,51325.92,36871.38
+294,Jacket,2,Prime,,6244.15
+295,Monitor Elite,6,Prime,60115.19,33945.24
+296,Jacket Max,6,Nova,84615.28,55400.64
+297,Keyboard Elite,7,UrbanStyle,56397.34,32856.43
+298,Keyboard Max,5,HomeMax,45327.4,24191.53
+299,Shampoo Plus,4,ProLine,62134.14,35309.46
+300,T-Shirt Plus,5,Prime,93105.56,69541.77
+301,Table Plus,11,SmartLife,52631.0,27853.69
+302,Building Blocks Plus,1,ProLine,60589.07,35584.48
+303,Headphones Elite,10,UrbanStyle,15961.58,9894.27
+304,Bluetooth Speaker Plus,10,NextGen,2838.99,1364.01
+305,Building Blocks Plus,9,HomeMax,90536.22,52122.96
+306,Keyboard Elite,10,Nova,38368.48,20084.77
+307,Monitor Plus,7,HomeMax,81976.79,58452.2
+308,Novel Plus,2,SmartLife,58719.67,36702.09
+309,Football Max,9,Elite,957.48,481.54
+310,Shampoo X,2,HomeMax,5065.14,3301.25
+311,T-Shirt X,4,TechPro,22724.15,15031.31
+312,Smartphone Pro,10,ProLine,6001.86,2746.38
+313,Backpack Elite,11,Prime,10125.11,5074.49
+314,Perfume,7,TechPro,67766.13,47097.79
+315,Cricket Bat Max,9,Nova,35518.96,23438.81
+316,Jacket X,12,UrbanStyle,99750.59,73233.23
+317,Laptop Max,4,HomeMax,79433.4,45312.39
+318,Cricket Bat Plus,3,NextGen,8467.81,4951.76
+319,Building Blocks X,8,Elite,76884.28,42263.47
+320,Jacket,5,Nova,28936.4,15503.31
+321,Cricket Bat Pro,13,Prime,61570.89,48071.06
+322,Shampoo X,4,TechPro,69990.1,34053.23
+323,Jacket Elite,11,Elite,,25625.24
+324,Smartphone Max,6,Elite,17844.16,10971.05
+325,Bluetooth Speaker Pro,2,TechPro,78418.6,39683.13
+326,Perfume,14,Elite,32250.99,20692.36
+327,Headphones,11,HomeMax,62569.77,31570.07
+328,Shampoo Pro,2,NextGen,39201.0,26230.26
+329,Jeans,1,HomeMax,82625.38,55475.83
+330,Monitor Plus,6,TechPro,15286.63,10538.36
+331,T-Shirt X,9,Elite,15700.17,11840.31
+332,Face Wash X,14,Prime,72102.08,48776.52
+333,Monitor Elite,7,UrbanStyle,8562.05,4710.18
+334,Camera Plus,10,HomeMax,2353.03,1082.68
+335,Novel Max,8,Vision,77336.33,41450.75
+336,Building Blocks,10,TechPro,15020.56,8038.27
+337,Bluetooth Speaker Max,4,Vision,43847.9,28930.99
+338,Jeans Elite,14,NextGen,61338.06,30324.52
+339,Table,13,Vision,25933.9,16125.99
+340,Yoga Mat,4,TechPro,49793.84,28376.24
+341,Backpack Plus,15,TechPro,91951.12,45866.26
+342,Football Max,2,Elite,66796.43,30767.56
+343,T-Shirt Plus,13,UrbanStyle,70092.87,41181.09
+344,Jacket Plus,7,UrbanStyle,87176.15,50481.97
+345,Keyboard Max,8,HomeMax,31729.08,18114.11
+346,Novel Max,8,Elite,67329.59,37698.2
+347,Sofa Elite,10,SmartLife,26165.74,15815.89
+348,Shoes Plus,10,ProLine,16635.74,12226.45
+349,Perfume Max,5,Elite,83080.01,38016.42
+350,Bluetooth Speaker Max,11,UrbanStyle,780.19,463.94
+351,Shoes Max,10,TechPro,38431.14,29787.33
+352,Novel,3,UrbanStyle,5612.81,3354.19
+353,Jacket Elite,13,HomeMax,71154.0,36485.15
+354,Backpack,12,HomeMax,2374.13,1434.68
+355,Shampoo Max,5,ProLine,86673.98,41216.27
+356,Camera Elite,2,Nova,86893.92,59075.71
+357,Bluetooth Speaker Plus,3,Vision,29412.2,18314.97
+358,Perfume,14,SmartLife,66879.39,46458.5
+359,T-Shirt Elite,15,UrbanStyle,72359.35,44303.78
+360,Smart Watch X,6,NextGen,29272.41,19887.78
+361,Mouse Plus,1,TechPro,65043.06,41328.03
+362,Jacket X,5,UrbanStyle,68127.3,53234.13
+363,Monitor Plus,13,UrbanStyle,44581.8,31470.19
+364,Smartphone X,12,TechPro,69931.93,38071.23
+365,Building Blocks Elite,12,NextGen,48926.12,35132.77
+366,Jeans Plus,1,UrbanStyle,40818.22,21507.05
+367,Notebook X,14,TechPro,42748.58,19301.86
+368,Toy Car Plus,3,Nova,2901.25,2269.36
+369,Toy Car,15,SmartLife,,37362.6
+370,Jeans Max,3,HomeMax,77368.84,58366.07
+371,Football Plus,4,ProLine,42401.39,25779.01
+372,Laptop X,7,Vision,16805.28,13310.78
+373,Jeans Elite,10,HomeMax,72433.41,48772.9
+374,Laptop Max,7,SmartLife,64083.48,34516.52
+375,Shoes X,15,Prime,13481.46,8719.83
+376,Shoes Max,15,TechPro,56912.27,42222.09
+377,Mouse Plus,14,TechPro,26302.79,15238.7
+378,Mixer Plus,15,Nova,37545.2,27734.81
+379,Smart Watch Max,2,Prime,29319.0,14319.5
+380,Toy Car X,13,Nova,71596.44,54635.38
+381,Toy Car Pro,9,Vision,21830.37,13826.77
+382,Face Wash,10,TechPro,73582.73,40473.77
+383,Camera Pro,1,Elite,27339.54,12914.0
+384,Toy Car X,7,Prime,34125.06,23562.88
+385,Chair,4,HomeMax,65522.11,35778.62
+386,Camera Elite,8,HomeMax,32107.93,20131.35
+387,Cookware Set,1,Vision,-100.0,1081.73
+388,Backpack Elite,15,NextGen,28326.86,13837.57
+389,Tablet Pro,9,Nova,9302.81,7205.02
+390,Toy Car Elite,3,Elite,79072.92,53767.24
+391,Cookware Set X,15,HomeMax,69452.7,46953.03
+392,Perfume Pro,8,Vision,43705.96,21299.93
+393,Jeans Elite,15,Elite,98099.07,61907.94
+394,Headphones X,2,Elite,57214.37,42299.19
+395,T-Shirt X,8,HomeMax,-100.0,46572.6
+396,Shoes Pro,3,Prime,,22185.89
+397,Laptop Max,14,Prime,96970.73,61839.05
+398,Tablet Max,4,Prime,64433.66,30505.53
+399,Backpack Elite,7,HomeMax,70617.81,45259.05
+400,Monitor Plus,6,Vision,57934.54,38100.27
+401,Camera Plus,3,TechPro,38912.05,26491.73
+402,Toy Car,8,TechPro,48301.39,31195.23
+403,Backpack X,11,Elite,81475.52,63156.62
+404,Sofa X,9,HomeMax,86926.89,39247.94
+405,Bluetooth Speaker X,1,NextGen,34229.04,17291.03
+406,Sofa Elite,3,HomeMax,43113.75,27854.13
+407,Backpack Pro,5,Nova,63869.54,46870.8
+408,Backpack Plus,3,SmartLife,87503.82,50727.35
+409,Smart Watch Plus,7,HomeMax,640.93,410.53
+410,Laptop X,15,UrbanStyle,91626.53,70859.39
+411,Cricket Bat Pro,15,HomeMax,63963.08,45921.27
+412,Notebook,9,NextGen,84492.19,66119.01
+413,Jacket,8,Vision,95022.62,46616.56
+414,Bluetooth Speaker Max,5,Vision,13001.51,9183.89
+415,Jeans Plus,15,Nova,309.45,204.51
+416,Building Blocks Pro,8,UrbanStyle,14813.4,6915.15
+417,Notebook Max,12,SmartLife,14253.07,7886.53
+418,Mouse,8,NextGen,96438.33,55170.4
+419,Novel,14,TechPro,66289.07,52693.81
+420,Cookware Set,13,ProLine,90348.45,70213.07
+421,Face Wash Elite,10,ProLine,11011.98,6361.26
+422,T-Shirt Elite,7,SmartLife,40383.06,24607.04
+423,Cookware Set X,1,HomeMax,72398.26,42148.07
+424,Camera Max,4,Prime,1804.56,1200.48
+425,Keyboard Max,3,Elite,94508.65,75157.51
+426,Perfume Max,11,HomeMax,19788.41,12083.05
+427,Keyboard Plus,12,SmartLife,83811.3,54712.8
+428,Cookware Set,4,SmartLife,1525.86,697.99
+429,Shampoo Plus,8,Prime,42249.08,30283.81
+430,Yoga Mat,8,Prime,58757.04,28139.66
+431,Cricket Bat,1,UrbanStyle,9799.04,4647.05
+432,Laptop Pro,7,Prime,50491.15,25098.78
+433,Mixer,9,NextGen,21051.7,11401.16
+434,Backpack X,15,HomeMax,45680.29,29450.4
+435,Backpack Max,4,Prime,50858.49,35591.05
+436,Toy Car Pro,8,ProLine,60092.28,29308.74
+437,Sofa X,7,HomeMax,9310.71,5011.51
+438,Perfume X,15,Elite,92427.89,73455.49
+439,Camera,14,Nova,83209.09,61101.23
+440,Mouse Pro,15,UrbanStyle,94252.64,73743.08
+441,Shampoo Elite,14,Vision,42443.61,21272.25
+442,Camera Elite,3,ProLine,53964.86,29268.08
+443,Keyboard,15,Nova,49906.39,24703.04
+444,Yoga Mat Pro,1,UrbanStyle,68982.77,48779.31
+445,Table Elite,1,Elite,66474.27,31922.69
+446,Laptop Max,13,Prime,8784.44,4027.06
+447,Mouse Plus,5,HomeMax,49651.63,24333.75
+448,Smartphone,12,HomeMax,69668.19,36182.29
+449,Toy Car Elite,6,Elite,84532.57,64950.74
+450,Perfume Plus,10,Nova,81219.99,39090.63
+451,Cricket Bat Pro,1,ProLine,59015.42,37428.36
+452,Monitor Pro,10,Nova,55393.83,35029.09
+453,Camera X,13,HomeMax,96724.22,49399.14
+454,Perfume Max,6,ProLine,6634.0,4247.85
+455,Keyboard X,13,HomeMax,68357.69,45633.76
+456,Building Blocks Max,1,Elite,70686.46,47478.33
+457,Headphones Plus,7,Vision,77077.38,45311.31
+458,Face Wash Pro,15,UrbanStyle,51282.12,37629.34
+459,Shampoo,3,ProLine,,20365.98
+460,Football Elite,5,NextGen,89434.12,70964.85
+461,Laptop Max,14,TechPro,91153.79,48047.23
+462,T-Shirt,1,HomeMax,54938.32,28800.42
+463,Notebook X,1,ProLine,43378.51,33638.04
+464,Cookware Set X,8,Vision,29163.55,14547.59
+465,Smart Watch,10,ProLine,30980.79,21176.7
+466,Sofa Elite,4,Nova,73397.96,42173.91
+467,Cricket Bat Pro,13,NextGen,40672.5,25218.48
+468,Notebook Pro,12,UrbanStyle,51006.89,31499.34
+469,Chair X,11,HomeMax,81087.04,42640.46
+470,Table X,7,Nova,90624.0,61929.62
+471,Cricket Bat,2,UrbanStyle,39771.92,28698.54
+472,Building Blocks Elite,8,Elite,17355.38,8775.23
+473,Shoes Elite,7,Nova,51569.38,35680.62
+474,Perfume,10,TechPro,19632.68,13257.04
+475,Novel Max,7,ProLine,17067.01,10967.33
+476,Toy Car,11,NextGen,53870.01,35727.6
+477,Mixer X,5,Vision,24335.38,13659.37
+478,Bluetooth Speaker Max,2,NextGen,34271.56,21139.3
+479,Shoes Max,3,Elite,97458.24,72370.64
+480,Laptop X,5,Prime,83892.74,64534.26
+481,Table Pro,12,SmartLife,31845.36,24632.3
+482,Football Elite,2,Elite,11114.17,8686.04
+483,Sofa X,6,UrbanStyle,58354.69,37935.22
+484,Notebook Max,10,TechPro,86766.78,49701.89
+485,Table Elite,9,SmartLife,8211.82,4023.4
+486,Shoes Pro,9,Nova,5797.03,3930.51
+487,Perfume X,1,UrbanStyle,18526.84,10086.37
+488,Jacket X,9,NextGen,83560.01,51969.84
+489,Face Wash Plus,1,ProLine,64327.53,46372.4
+490,Laptop Pro,4,Prime,10347.2,7833.0
+491,Laptop Pro,11,Nova,64445.85,37829.63
+492,Tablet Plus,8,Elite,57247.74,45177.84
+493,Face Wash X,11,UrbanStyle,34594.03,27620.3
+494,Notebook Plus,4,TechPro,40925.82,21436.42
+495,Table Pro,11,Nova,38567.29,29320.88
+496,Sofa,13,SmartLife,19717.45,15362.79
+497,Keyboard Elite,13,SmartLife,65190.58,38998.05
+498,Yoga Mat X,12,SmartLife,45232.98,24142.03
+499,Perfume Max,1,TechPro,49582.85,35881.28
+500,Face Wash Max,13,ProLine,30646.54,23938.41
